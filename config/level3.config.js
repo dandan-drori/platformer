@@ -1,0 +1,48 @@
+export const level3 = {
+    grid: [
+        "<                                                              >",
+        "<                                                              >",
+        "<                                                              >",
+        "<                                                              >",
+        "<                                                              >",
+        "<                                                              >",
+        "<                                                              >",
+        "<                                                              >",
+        "<                                                              >",
+        "<                                                              >",
+        "<                                                              >",
+        "<                                                              >",
+        "<                                                              >",
+        "<                                                              >",
+        "<                                                              >",
+        "<                                             C                >",
+        "<                                                      S   D   >",
+        "<                                                    XXXXXXXXXX>",
+        "<                                                              >",
+        "<                                                              >",
+        "<                             C                                >",
+        "<                                                              >",
+        "<                                                              >",
+        "<                                           S C                >",
+        "<                                         XXXXXXXXX            >",
+        "<                                                              >",
+        "<                                                              >",
+        "<                                                              >",
+        "<                             C  S                             >",
+        "<                         XXXXXXXXX                            >",
+        "<                                                              >",
+        "<    P                                                         >",
+        "<                                                              >",
+        "<                                                              >",
+        "<                  S                                           >",
+        "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+    ],
+    hints: [
+        {
+            id: 'intro_spikes',
+            targetCol: 19,
+            targetRow: 33,
+            text: "These are Spikes.\nHarmless when down, but deadly when up!",
+        }
+    ]
+};

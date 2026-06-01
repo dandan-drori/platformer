@@ -1,0 +1,52 @@
+import { HintTriggerTypes } from '../constants/hint-trigger-types.js';
+
+export const level5 = {
+    grid: [
+        "<                                                              >",
+        "<                                                              >",
+        "<                                                              >",
+        "<                                                              >",
+        "<                                                              >",
+        "<                                                              >",
+        "<                                C           C                 >",
+        "<                              XXXXX       XXXXX               >",
+        "<                     S C                          C           >",
+        "<                     XXXXX                       XXX          >",
+        "<               C                                       C      >",
+        "<              XXX                                     XXXX    >",
+        "<                                                              >",
+        "<               C                                              >",
+        "<              XXX                                             >",
+        "<                                                             D>",
+        "<                         C S                               XXX>",
+        "<                       XXXXX                                  >",
+        "<                                                              >",
+        "<                                      B CG                    >",
+        "<                                      XXXXX                   >",
+        "<                                                              >",
+        "<                                                              >",
+        "<                                                              >",
+        "<                             C S                              >",
+        "<                           XXXXX                              >",
+        "<                                                              >",
+        "<                                                              >",
+        "<                                                       C      >",
+        "<                                                              >",
+        "<                                        S C                   >",
+        "<                                        XXXXX                 >",
+        "<                                                              >",
+        "<   P                                                          >",
+        "<                               G                          B   >",
+        "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+    ],
+    hints: [
+        {
+            id: 'new_enemy_goomba',
+            targetCol: 12,
+            targetRow: 28,
+            text: "The Goomba will hurt you if you get too close,\nBut jumping on it will defeat it!",
+            direction: 'down',
+            triggerType: HintTriggerTypes.GOOMBA,
+        }
+    ],
+};

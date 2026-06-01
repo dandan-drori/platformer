@@ -1,0 +1,27 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: #1a1a1a;
+    /*cursor: none;*/
+
+    /* Flexbox keeps it dead center */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+canvas {
+    /* Tell the canvas to try and take up the whole screen */
+    width: 100vw;
+    height: 100vh;
+
+    /* This tells the browser: "Stretch the canvas as much as possible,
+       but STOP if stretching it more would distort the aspect ratio" */
+    object-fit: contain;
+
+    /* This keeps your 16x16 tiles looking chunky and retro instead of blurry */
+    image-rendering: pixelated;
+}

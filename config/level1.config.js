@@ -1,0 +1,58 @@
+import { HintTriggerTypes } from '../constants/hint-trigger-types.js';
+
+export const level1 = {
+    grid: [
+        "<                                                              >",
+        "<                                                              >",
+        "<                                                              >",
+        "<                                                              >",
+        "<                                                              >",
+        "<                                                              >",
+        "<                                                              >",
+        "<                                                              >",
+        "<                                                              >",
+        "<                                                              >",
+        "<                                                              >",
+        "<                                                              >",
+        "<                                                              >",
+        "<                                                              >",
+        "<                                                              >",
+        "<                                                              >",
+        "<                                                              >",
+        "<                                                              >",
+        "<                                                              >",
+        "<                                                              >",
+        "<                                                              >",
+        "<                                                              >",
+        "<                                                              >",
+        "<                                                              >",
+        "<                                                              >",
+        "<                                                              >",
+        "<                                                              >",
+        "<                                                              >",
+        "<                                                              >",
+        "<                                                              >",
+        "<                                                              >",
+        "<                                                              >",
+        "<    P                                                         >",
+        "<                                                              >",
+        "<                                                       D      >",
+        "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+    ],
+    hints: [
+        {
+            id: 'intro_movement',
+            targetCol: 5.75,
+            targetRow: 32,
+            text: "This is Zap.\nUse the arrow keys to\nmove him around!",
+            triggerType: HintTriggerTypes.INPUT,
+        },
+        {
+            id: 'intro_door',
+            targetCol: 55.5,
+            targetRow: 32,
+            text: "Enter an open door\nto move to the next level!",
+            triggerType: HintTriggerTypes.DOOR,
+        },
+    ]
+}
